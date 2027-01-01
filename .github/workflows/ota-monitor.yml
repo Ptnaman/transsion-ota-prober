@@ -1,0 +1,78 @@
+name: Transsion OTA Monitor
+
+on:
+  workflow_dispatch:
+    inputs:
+      device:
+        description: 'Optional model code (e.g. X6895B)'
+        required: false
+        type: string
+      region:
+        description: 'Optional region code (e.g. OP)'
+        required: false
+        type: string
+      send_telegram:
+        description: 'Send new results to configured Telegram channel'
+        type: boolean
+        default: true
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ota-monitor
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test detector
+        run: python -m unittest discover -s tests -v
+      - name: Probe OTA servers
+        id: probe
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          DEVICE: ${{ inputs.device }}
+          REGION: ${{ inputs.region }}
+          SEND_TELEGRAM: ${{ github.event_name == 'schedule' || inputs.send_telegram }}
+        shell: bash
+        run: |
+          set -uo pipefail
+          args=(--jobs 4 --timeout 1800)
+          if [[ -n "$DEVICE" ]]; then args+=(--device "$DEVICE"); fi
+          if [[ -n "$REGION" ]]; then args+=(--region "$REGION"); fi
+          if [[ "$SEND_TELEGRAM" != true ]]; then args+=(--skip-telegram); fi
+          python checkota.py "${args[@]}" | tee ota.log
+          status=${PIPESTATUS[0]}
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+      - name: Persist OTA catalog
+        if: always()
+        run: |
+          set -e
+          if ! git diff --quiet -- data/updates.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/updates.json
+            git commit -m "Refresh OTA catalog"
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ota-results
+          path: |
+            data/updates.json
+            ota.log
+          retention-days: 7
+      - name: Report probe failures
+        if: steps.probe.outputs.status != '0'
+        run: exit 1

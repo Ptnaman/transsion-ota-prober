@@ -1,0 +1,976 @@
+{
+  "schemaVersion": 1,
+  "devices": [
+    {
+      "brand": "Infinix",
+      "model": "Infinix XPAD 30 Pro",
+      "codename": "X1103",
+      "region": "OP",
+      "fingerprint": "Infinix/X1103-OP/Infinix-X1103:16/BP2A.250605.031.A3/301550008:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X1103.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix XPAD 20 Pro",
+      "codename": "X1201",
+      "region": "OP",
+      "fingerprint": "Infinix/X1201-OP/Infinix-X1201:15/AP3A.240905.015.A2/260505V1370:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix XPAD GT (SD888)",
+      "codename": "X1301",
+      "region": "OP",
+      "fingerprint": "Infinix/X1301-OP/Infinix-X1301:14/UKQ1.240826.001/251218V74:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 50i",
+      "codename": "X6531",
+      "region": "OP",
+      "fingerprint": "Infinix/X6531-OP/Infinix-X6531:14/UP1A.231005.007/261113V3340:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6531.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 50i (B)",
+      "codename": "X6531B",
+      "region": "OP",
+      "fingerprint": "Infinix/X6531B-OP/Infinix-X6531B:14/UP1A.231005.007/261010V1152:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6531B.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix SMART 10",
+      "codename": "X6725",
+      "region": "OP",
+      "fingerprint": "Infinix/X6725-OP/Infinix-X6725:15/AP3A.240905.015.A2/205004:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6725.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix SMART 10 PLUS",
+      "codename": "X6725C",
+      "region": "OP",
+      "fingerprint": "Infinix/X6725C-OP/Infinix-X6725C:15/AP3A.240905.015.A2/205005:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6725C.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 60 5G",
+      "codename": "X6726B",
+      "region": "OP",
+      "fingerprint": "Infinix/X6726B-OP/Infinix-X6726B:15/AP3A.240905.015.A2/205016:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6726B.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 60i",
+      "codename": "X6728",
+      "region": "OP",
+      "fingerprint": "Infinix/X6728-OP/Infinix-X6728:15/AP3A.240905.015.A2/205036:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6728.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 60i 5G",
+      "codename": "X6730B",
+      "region": "OP",
+      "fingerprint": "Infinix/X6730B-OP/Infinix-X6730B:15/AP3A.240905.015.A2/200002:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6730B.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix ZERO 30 5G",
+      "codename": "X6731",
+      "region": "GL",
+      "fingerprint": "Infinix/X6731-GL/Infinix-X6731:14/UP1A.231005.007/250623V689:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix ZERO 30 4G",
+      "codename": "X6731B",
+      "region": "OP",
+      "fingerprint": "Infinix/X6731B-OP/Infinix-X6731B:14/UP1A.231005.007/250808V510:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix SMART 20",
+      "codename": "X6840",
+      "region": "OP",
+      "fingerprint": "Infinix/X6840-OP/Infinix-X6840:16/BP2A.250605.031.A3/301600040:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6840.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40 Pro 4G",
+      "codename": "X6850",
+      "region": "OP",
+      "fingerprint": "Infinix/X6850-OP/Infinix-X6850:15/AP3A.240905.015.A2/180004:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40S",
+      "codename": "X6850B",
+      "region": "OP",
+      "fingerprint": "Infinix/X6850B-OP/Infinix-X6850B:15/AP3A.240905.015.A2/180004:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40 Pro 5G",
+      "codename": "X6851",
+      "region": "OP",
+      "fingerprint": "Infinix/X6851-OP/Infinix-X6851:16/BP2A.250605.031.A3/301300006:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40 Pro+ 5G",
+      "codename": "X6851B",
+      "region": "OP",
+      "fingerprint": "Infinix/X6851B-OP/Infinix-X6851B:16/BP2A.250605.031.A3/301300006:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40 5G",
+      "codename": "X6852",
+      "region": "EU",
+      "fingerprint": "Infinix/X6852-EU/Infinix-X6852:15/AP3A.240905.015.A2/170031:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40 5G",
+      "codename": "X6852",
+      "region": "IN",
+      "fingerprint": "Infinix/X6852-IN/Infinix-X6852:15/AP3A.240905.015.A2/170032:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40 5G",
+      "codename": "X6852",
+      "region": "OP",
+      "fingerprint": "Infinix/X6852-OP/Infinix-X6852:16/BP2A.250605.031.A3/301300004:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 40 4G",
+      "codename": "X6853",
+      "region": "OP",
+      "fingerprint": "Infinix/X6853-OP/Infinix-X6853:15/AP3A.240905.015.A2/180003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 50 Pro 4G",
+      "codename": "X6855",
+      "region": "OP",
+      "fingerprint": "Infinix/X6855-OP/Infinix-X6855:16/BP2A.250605.031.A3/301650029:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6855.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 50 Pro+ 5G",
+      "codename": "X6856",
+      "region": "RU",
+      "fingerprint": "Infinix/X6856-RU/Infinix-X6856:16/BP2A.250605.031.A3/201500012:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 50 Pro+ 5G",
+      "codename": "X6856",
+      "region": "TR",
+      "fingerprint": "Infinix/X6856-TR/Infinix-X6856:16/BP2A.250605.031.A3/201500012:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 50X 5G",
+      "codename": "X6857",
+      "region": "OP",
+      "fingerprint": "Infinix/X6857-OP/Infinix-X6857:16/BP2A.250605.031.A3/201500013:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 50 4G",
+      "codename": "X6858",
+      "region": "OP",
+      "fingerprint": "Infinix/X6858-OP/Infinix-X6858:16/BP2A.250605.031.A3/301650021:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6858.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix ZERO 40 4G",
+      "codename": "X6860",
+      "region": "OP",
+      "fingerprint": "Infinix/X6860-OP/Infinix-X6860:15/AP3A.240905.015.A2/180002:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix ZERO 40 5G",
+      "codename": "X6861",
+      "region": "OP",
+      "fingerprint": "Infinix/X6861-OP/Infinix-X6861:15/AP3A.240905.015.A2/180005:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 50s 5G",
+      "codename": "X6870",
+      "region": "IN",
+      "fingerprint": "Infinix/X6870-IN/Infinix-X6870:16/BP2A.250605.031.A3/201500023:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 50s 5G",
+      "codename": "X6870",
+      "region": "OP",
+      "fingerprint": "Infinix/X6870-OP/Infinix-X6870:16/BP2A.250605.031.A3/201500023:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 20 Pro",
+      "codename": "X6871",
+      "region": "IN",
+      "fingerprint": "Infinix/X6871-IN/Infinix-X6871:15/AP3A.240905.015.A2/180003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 20 Pro",
+      "codename": "X6871",
+      "region": "OP",
+      "fingerprint": "Infinix/X6871-OP/Infinix-X6871:15/AP3A.240905.015.A2/180003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 20 Pro",
+      "codename": "X6871",
+      "region": "RU",
+      "fingerprint": "Infinix/X6871-RU/Infinix-X6871:15/AP3A.240905.015.A2/180003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 30 Pro",
+      "codename": "X6873",
+      "region": "IN",
+      "fingerprint": "Infinix/X6873-IN/Infinix-X6873:16/BP2A.250605.031.A3/201500011:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 30 Pro",
+      "codename": "X6873",
+      "region": "OP",
+      "fingerprint": "Infinix/X6873-OP/Infinix-X6873:16/BP2A.250605.031.A3/201500011:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 30 Pro",
+      "codename": "X6873",
+      "region": "RU",
+      "fingerprint": "Infinix/X6873-RU/Infinix-X6873:16/BP2A.250605.031.A3/201500011:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 30 Pro",
+      "codename": "X6873",
+      "region": "TR",
+      "fingerprint": "Infinix/X6873-TR/Infinix-X6873:16/BP2A.250605.031.A3/201500011:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 30",
+      "codename": "X6876",
+      "region": "IN",
+      "fingerprint": "Infinix/X6876-IN/Infinix-X6876:16/BP2A.250605.031.A3/201500013:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 30",
+      "codename": "X6876",
+      "region": "OP",
+      "fingerprint": "Infinix/X6876-OP/Infinix-X6876:16/BP2A.250605.031.A3/201500013:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 30",
+      "codename": "X6876",
+      "region": "RU",
+      "fingerprint": "Infinix/X6876-RU/Infinix-X6876:16/BP2A.250605.031.A3/201500013:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 60 Ultra",
+      "codename": "X6877",
+      "region": "OP",
+      "fingerprint": "Infinix/X6877-OP/Infinix-X6877:16/BP2A.250605.031.A3/301600043:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6877.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 60 Pro 5G (SD7sG4)",
+      "codename": "X6878",
+      "region": "OP",
+      "fingerprint": "Infinix/X6878-OP/Infinix-X6878:16/BP2A.250605.031.A3/301650042:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6878.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE 60 5G",
+      "codename": "X6879",
+      "region": "OP",
+      "fingerprint": "Infinix/X6879-OP/Infinix-X6879:16/BP2A.250605.031.A3/301600040:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6879.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 50 Pro+",
+      "codename": "X6880",
+      "region": "OP",
+      "fingerprint": "Infinix/X6880-OP/Infinix-X6880:15/AP3A.240905.015.A2/185001:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 60 Pro",
+      "codename": "X6885",
+      "region": "OP",
+      "fingerprint": "Infinix/X6885-OP/Infinix-X6885:16/BP2A.250605.031.A3/301400011:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 60 Pro+",
+      "codename": "X6886",
+      "region": "OP",
+      "fingerprint": "Infinix/X6886-OP/Infinix-X6886:16/BP2A.250605.031.A3/301650019:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6886.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix NOTE Edge",
+      "codename": "X6887",
+      "region": "OP",
+      "fingerprint": "Infinix/X6887-OP/Infinix-X6887:16/BP2A.250605.031.A3/301600039:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6887.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 50 Pro",
+      "codename": "X6891",
+      "region": "OP",
+      "fingerprint": "Infinix/X6891-OP/Infinix-X6891:16/BP2A.250605.031.A3/301650042:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6891.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 70",
+      "codename": "X6895B",
+      "region": "OP",
+      "fingerprint": "Infinix/X6895B-OP/Infinix-X6895B:16/BP2A.250605.031.A3/301600038:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6895B.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix HOT 70 Pro 5G",
+      "codename": "X6896",
+      "region": "OP",
+      "fingerprint": "Infinix/X6896-OP/Infinix-X6896:16/BP2A.250605.031.A3/301600029:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-X6896.yml"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix ZERO Flip",
+      "codename": "X6962",
+      "region": "IN",
+      "fingerprint": "Infinix/X6962-IN/Infinix-X6962:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix ZERO Flip",
+      "codename": "X6962",
+      "region": "OP",
+      "fingerprint": "Infinix/X6962-OP/Infinix-X6962:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix ZERO Flip",
+      "codename": "X6962",
+      "region": "RU",
+      "fingerprint": "Infinix/X6962-RU/Infinix-X6962:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "itel",
+      "model": "itel A300+",
+      "codename": "A681L",
+      "region": "OP",
+      "fingerprint": "itel/A681L-OP/itel-A681L:16/BP2A.250605.031.A3/301650054:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-A681L.yml"
+    },
+    {
+      "brand": "itel",
+      "model": "itel CITY 200",
+      "codename": "C681L",
+      "region": "OP",
+      "fingerprint": "itel/C681L-OP/itel-C681L:15/AP3A.240905.015.A2/200012:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-C681L.yml"
+    },
+    {
+      "brand": "itel",
+      "model": "itel Super 26 Ultra",
+      "codename": "S688LN",
+      "region": "OP",
+      "fingerprint": "itel/S688LN-OP/itel-S688LN:15/AP3A.240905.015.A2/200014:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-S688LN.yml"
+    },
+    {
+      "brand": "Itel",
+      "model": "itel A80",
+      "codename": "A671LC",
+      "region": "OP",
+      "fingerprint": "Itel/A671LC-OP/itel-A671LC:14/UP1A.231005.007/261012V1681:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-A671LC.yml"
+    },
+    {
+      "brand": "Itel",
+      "model": "itel P70",
+      "codename": "P673L",
+      "region": "OP",
+      "fingerprint": "Itel/P673L-OP/itel-P673L:14/UP1A.231005.007/261102V1637:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-P673L.yml"
+    },
+    {
+      "brand": "Itel",
+      "model": "itel S25",
+      "codename": "S685LN",
+      "region": "OP",
+      "fingerprint": "Itel/S685LN-OP/itel-S685LN:15/AP3A.240905.015.A2/195004:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-S685LN.yml"
+    },
+    {
+      "brand": "Itel",
+      "model": "itel S25 Ultra",
+      "codename": "S686LN",
+      "region": "OP",
+      "fingerprint": "Itel/S686LN-OP/itel-S686LN:15/AP3A.240905.015.A2/195002:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-S686LN.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Fold 5G",
+      "codename": "AD10",
+      "region": "GL",
+      "fingerprint": "TECNO/AD10-GL/TECNO-AD10:15/AP3A.240905.015.A2/135017:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Fold 5G",
+      "codename": "AD10",
+      "region": "RU",
+      "fingerprint": "TECNO/AD10-RU/TECNO-AD10:15/AP3A.240905.015.A2/135020:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Fold 5G",
+      "codename": "AD10",
+      "region": "TR",
+      "fingerprint": "TECNO/AD10-TR/TECNO-AD10:15/AP3A.240905.015.A2/135021:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Flip 5G",
+      "codename": "AD11",
+      "region": "GL",
+      "fingerprint": "TECNO/AD11-GL/TECNO-AD11:15/AP3A.240905.015.A2/135021:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Fold2 5G",
+      "codename": "AE10",
+      "region": "IN",
+      "fingerprint": "TECNO/AE10-IN/TECNO-AE10:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Fold2 5G",
+      "codename": "AE10",
+      "region": "OP",
+      "fingerprint": "TECNO/AE10-OP/TECNO-AE10:15/AP3A.240905.015.A2/135001:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Fold2 5G",
+      "codename": "AE10",
+      "region": "RU",
+      "fingerprint": "TECNO/AE10-RU/TECNO-AE10:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Fold2 5G",
+      "codename": "AE10",
+      "region": "TR",
+      "fingerprint": "TECNO/AE10-TR/TECNO-AE10:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Flip2 5G",
+      "codename": "AE11",
+      "region": "IN",
+      "fingerprint": "TECNO/AE11-IN/TECNO-AE11:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Flip2 5G",
+      "codename": "AE11",
+      "region": "OP",
+      "fingerprint": "TECNO/AE11-OP/TECNO-AE11:15/AP3A.240905.015.A2/135001:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Flip2 5G",
+      "codename": "AE11",
+      "region": "RU",
+      "fingerprint": "TECNO/AE11-RU/TECNO-AE11:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO PHANTOM V Flip2 5G",
+      "codename": "AE11",
+      "region": "TR",
+      "fingerprint": "TECNO/AE11-TR/TECNO-AE11:15/AP3A.240905.015.A2/135003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 30 4G",
+      "codename": "CL6",
+      "region": "OP",
+      "fingerprint": "TECNO/CL6-OP/TECNO-CL6:15/AP3A.240905.015.A2/180003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 30 4G (k)",
+      "codename": "CL6k",
+      "region": "OP",
+      "fingerprint": "TECNO/CL6k-OP/TECNO-CL6k:16/BP2A.250605.031.A3/301600013:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CL6k.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 30 5G",
+      "codename": "CL7",
+      "region": "OP",
+      "fingerprint": "TECNO/CL7-OP/TECNO-CL7:16/BP2A.250605.031.A3/301300008:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 30 Pro 5G",
+      "codename": "CL8",
+      "region": "OP",
+      "fingerprint": "TECNO/CL8-OP/TECNO-CL8:15/AP3A.240905.015.A2/185003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 30 Premier 5G",
+      "codename": "CL9",
+      "region": "OP",
+      "fingerprint": "TECNO/CL9-OP/TECNO-CL9:15/AP3A.240905.015.A2/185003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 30S",
+      "codename": "CLA5",
+      "region": "OP",
+      "fingerprint": "TECNO/CLA5-OP/TECNO-CLA5:16/BP2A.250605.031.A3/301400007:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 30S Pro",
+      "codename": "CLA6",
+      "region": "OP",
+      "fingerprint": "TECNO/CLA6-OP/TECNO-CLA6:16/BP2A.250605.031.A3/301400008:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 40 4G",
+      "codename": "CM5",
+      "region": "RU",
+      "fingerprint": "TECNO/CM5-RU/TECNO-CM5:16/BP2A.250605.031.A3/201500015:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 40 Pro 4G",
+      "codename": "CM6",
+      "region": "OP",
+      "fingerprint": "TECNO/CM6-OP/TECNO-CM6:16/BP2A.250605.031.A3/301650020:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CM6.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 40 Pro 5G",
+      "codename": "CM7",
+      "region": "OP",
+      "fingerprint": "TECNO/CM7-OP/TECNO-CM7:16/BP2A.250605.031.A3/201500011:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 40 Premier 5G",
+      "codename": "CM8",
+      "region": "OP",
+      "fingerprint": "TECNO/CM8-OP/TECNO-CM8:16/BP2A.250605.031.A3/201500015:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 50 4G",
+      "codename": "CN5",
+      "region": "OP",
+      "fingerprint": "TECNO/CN5-OP/TECNO-CN5:16/BP2A.250605.031.A3/301600035:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CN5.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 50 Pro 4G",
+      "codename": "CN5c",
+      "region": "OP",
+      "fingerprint": "TECNO/CN5c-OP/TECNO-CN5c:16/BP2A.250605.031.A3/301600047:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CN5c.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON Slim",
+      "codename": "CN6",
+      "region": "OP",
+      "fingerprint": "TECNO/CN6-OP/TECNO-CN6:16/BP2A.250605.031.A3/301600071:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CN6.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON Air",
+      "codename": "CN6c",
+      "region": "OP",
+      "fingerprint": "TECNO/CN6c-OP/TECNO-CN6c:16/BP2A.250605.031.A3/301600040:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CN6c.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 50 Ultra 5G / Pro 5G",
+      "codename": "CN7c",
+      "region": "OP",
+      "fingerprint": "TECNO/CN7c-OP/TECNO-CN7c:16/BP2A.250605.031.A3/301600072:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CN7c.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO CAMON 50 Ultra 5G / Pro 5G",
+      "codename": "CN7c",
+      "region": "OP-M1",
+      "fingerprint": "TECNO/CN7c-OP-M1/TECNO-CN7c:16/BP2A.250605.031.A3/301600072:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-CN7c.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK Go 1",
+      "codename": "KL4",
+      "region": "OP",
+      "fingerprint": "TECNO/KL4-OP/TECNO-KL4:14/UP1A.231005.007/261106V4522:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KL4.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 30C",
+      "codename": "KL5",
+      "region": "OP",
+      "fingerprint": "TECNO/KL5-OP/TECNO-KL5:14/UP1A.231005.007/261117V2269:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KL5.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK Go 2",
+      "codename": "KM4",
+      "region": "OP",
+      "fingerprint": "TECNO/KM4-OP/TECNO-KM4:15/AP3A.240905.015.A2/205001:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM4.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 40 / 40S",
+      "codename": "KM5",
+      "region": "OP",
+      "fingerprint": "TECNO/KM5-OP/TECNO-KM5:15/AP3A.240905.015.A2/205017:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM5.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 40 Pro",
+      "codename": "KM6",
+      "region": "OP",
+      "fingerprint": "TECNO/KM6-OP/TECNO-KM6:15/AP3A.240905.015.A2/205007:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM6.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 40 Pro+",
+      "codename": "KM7",
+      "region": "OP",
+      "fingerprint": "TECNO/KM7-OP/TECNO-KM7:15/AP3A.240905.015.A2/205004:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM7.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK Slim",
+      "codename": "KM7k",
+      "region": "OP",
+      "fingerprint": "TECNO/KM7k-OP/TECNO-KM7k:15/AP3A.240905.015.A2/205003:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM7k.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK Go 5G",
+      "codename": "KM8",
+      "region": "IN",
+      "fingerprint": "TECNO/KM8-IN/TECNO-KM8:15/AP3A.240905.015.A2/205006:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM8.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 40 5G",
+      "codename": "KM8n",
+      "region": "OP",
+      "fingerprint": "TECNO/KM8n-OP/TECNO-KM8n:15/AP3A.240905.015.A2/205005:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM8n.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA Slim 5G",
+      "codename": "KM9",
+      "region": "OP",
+      "fingerprint": "TECNO/KM9-OP/TECNO-KM9:16/BP2A.250605.031.A3/301650032:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KM9.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK Go 3",
+      "codename": "KN3",
+      "region": "OP",
+      "fingerprint": "TECNO/KN3-OP/TECNO-KN3:15/AP3A.240905.015.A2/205015:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KN3.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 50 4G",
+      "codename": "KN4",
+      "region": "OP",
+      "fingerprint": "TECNO/KN4-OP/TECNO-KN4:16/BP2A.250605.031.A3/301600072:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KN4.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 50 5G",
+      "codename": "KN8",
+      "region": "IN",
+      "fingerprint": "TECNO/KN8-IN/TECNO-KN8:16/BP2A.250605.031.A3/301650067:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KN8.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POP 20C",
+      "codename": "KO2",
+      "region": "OP",
+      "fingerprint": "TECNO/KO2-OP/TECNO-KO2:16/BP2A.250605.031.A3/301650066:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KO2.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK Go 3 Pro",
+      "codename": "KO3",
+      "region": "OP",
+      "fingerprint": "TECNO/KO3-OP/TECNO-KO3:16/BP2A.250605.031.A3/301600025:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KO3.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO SPARK 50 Pro / SPARK 50T",
+      "codename": "KO5",
+      "region": "OP",
+      "fingerprint": "TECNO/KO5-OP/TECNO-KO5:16/BP2A.250605.031.A3/301500037:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-KO5.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 6 Neo",
+      "codename": "LI6",
+      "region": "OP",
+      "fingerprint": "TECNO/LI6-OP/TECNO-LI6:15/AP3A.240905.015.A2/170004:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 6",
+      "codename": "LI7",
+      "region": "OP",
+      "fingerprint": "TECNO/LI7-OP/TECNO-LI7:15/AP3A.240905.015.A2/170003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 6 Pro",
+      "codename": "LI9",
+      "region": "OP",
+      "fingerprint": "TECNO/LI9-OP/TECNO-LI9:15/AP3A.240905.015.A2/170005:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 7 4G / POVA 7 Neo 4G",
+      "codename": "LJ6",
+      "region": "OP",
+      "fingerprint": "TECNO/LJ6-OP/TECNO-LJ6:16/BP2A.250605.031.A3/301600016:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-LJ6.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 7 5G",
+      "codename": "LJ7",
+      "region": "OP",
+      "fingerprint": "TECNO/LJ7-OP/TECNO-LJ7:16/BP2A.250605.031.A3/301650016:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-LJ7.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 7 Pro 5G",
+      "codename": "LJ8",
+      "region": "RU",
+      "fingerprint": "TECNO/LJ8-RU/TECNO-LJ8:15/AP3A.240905.015.A2/180001:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA Curve 5G",
+      "codename": "LJ8k",
+      "region": "IN",
+      "fingerprint": "TECNO/LJ8k-IN/TECNO-LJ8k:15/AP3A.240905.015.A2/180003:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 7 Ultra 5G",
+      "codename": "LJ9",
+      "region": "OP",
+      "fingerprint": "TECNO/LJ9-OP/TECNO-LJ9:16/BP2A.250605.031.A3/301600018:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-LJ9.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 8 5G",
+      "codename": "LK6",
+      "region": "OP",
+      "fingerprint": "TECNO/LK6-OP/TECNO-LK6:16/BP2A.250605.031.A3/301600035:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-LK6.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA 8 Pro 5G",
+      "codename": "LK7",
+      "region": "OP",
+      "fingerprint": "TECNO/LK7-OP/TECNO-LK7:16/BP2A.250605.031.A3/301350020:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA Curve 2 5G",
+      "codename": "LK7k",
+      "region": "IN",
+      "fingerprint": "TECNO/LK7k-IN/TECNO-LK7k:16/BP2A.250605.031.A3/301600035:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-LK7k.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO POVA Curve 2 5G",
+      "codename": "LK7k",
+      "region": "OP",
+      "fingerprint": "TECNO/LK7k-OP/TECNO-LK7k:16/BP2A.250605.031.A3/301600035:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-LK7k.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO MEGAPAD 11",
+      "codename": "T1101",
+      "region": "OP",
+      "fingerprint": "TECNO/T1101-OP/TECNO-T1101:14/UP1A.231005.007/261027V1064:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-T1101.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO MEGAPAD SE (SD685)",
+      "codename": "T1102",
+      "region": "OP",
+      "fingerprint": "TECNO/T1102-OP/TECNO-T1102:15/AQ3A.250226.002/251231V152:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO MEGAPAD 2",
+      "codename": "T1103",
+      "region": "OP",
+      "fingerprint": "TECNO/T1103-OP/TECNO-T1103:16/BP2A.250605.031.A3/301650020:user/release-keys",
+      "origin": "Observed model and build identifiers: ramabondanp/transsion-ota-prober configs/config-T1103.yml"
+    },
+    {
+      "brand": "TECNO",
+      "model": "TECNO MegaPad Pro",
+      "codename": "T1201",
+      "region": "OP",
+      "fingerprint": "TECNO/T1201-OP/TECNO-T1201:15/AP3A.240905.015.A2/260120V1317:user/release-keys",
+      "origin": "Ptnaman/transsion-apk firmware source records"
+    }
+  ],
+  "unresolvedCodenames": [
+    "X6857B"
+  ]
+}
