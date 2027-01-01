@@ -1,0 +1,31 @@
+name: NOTE 60 Ultra live OTA check
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/note60-ultra-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Check Google OTA for X6877 OP
+        shell: bash
+        run: |
+          set -o pipefail
+          python checkota.py --device X6877 --region OP --jobs 1 --timeout 180 --skip-telegram --output note60-ultra-ota.json | tee note60-ultra.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: note60-ultra-ota-check
+          path: |
+            note60-ultra-ota.json
+            note60-ultra.log
+          retention-days: 7
